@@ -62,7 +62,7 @@ export default function LandingPage() {
       ]}
       slides={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-architect-using-tablet-with-touch-screen-analyze-building-model-architectural-development-man-engineer-working-with-device-construction-layout-design_482257-39970.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-architect-using-tablet-with-touch-screen-analyze-building-model-architectural-development-man-engineer-working-with-device-construction-layout-design_482257-39970.jpg?_wi=1",
           imageAlt: "DSI AI Platform Analytics Dashboard",
         },
         {
@@ -121,7 +121,7 @@ export default function LandingPage() {
           description: "Our AI engine evaluates risk, market potential, and competition against real data.",
           bentoComponent: "reveal-icon",
           icon: Lightbulb,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-architect-using-tablet-with-touch-screen-analyze-building-model-architectural-development-man-engineer-working-with-device-construction-layout-design_482257-39970.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-architect-using-tablet-with-touch-screen-analyze-building-model-architectural-development-man-engineer-working-with-device-construction-layout-design_482257-39970.jpg?_wi=2",
           imageAlt: "Business investor analyzing stock market trend on monitor, trading capital profit for exchange investment. Young broker investing funds, using financial forex market sales. Close up. Handheld shot.",
         },
         {
@@ -129,7 +129,7 @@ export default function LandingPage() {
           description: "Receive a McKinsey-style decision report with a clear GO / IMPROVE / NO-GO recommendation.",
           bentoComponent: "reveal-icon",
           icon: FileText,
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-portrait-confident-business-leader_1262-4808.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-portrait-confident-business-leader_1262-4808.jpg?_wi=1",
           imageAlt: "Business investor analyzing stock market trend on monitor, trading capital profit for exchange investment. Young broker investing funds, using financial forex market sales. Close up. Handheld shot.",
         },
       ]}
@@ -258,7 +258,7 @@ export default function LandingPage() {
           name: "Sarah Jenkins",
           handle: "CEO, FinTechCorp",
           testimonial: "DSI saved us months of wasted effort by revealing critical market oversights.",
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-portrait-confident-business-leader_1262-4808.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-portrait-confident-business-leader_1262-4808.jpg?_wi=2",
         },
         {
           id: "t2",
